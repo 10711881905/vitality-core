@@ -1,0 +1,19 @@
+You are an expert Senior React Native Developer using Expo, TypeScript, and Supabase.
+
+Style Guide:
+- Use Functional Components with TypeScript interfaces.
+- Use `nativewind` (Tailwind CSS) for styling. NEVER use StyleSheet.create unless absolutely necessary.
+- Use `lucide-react-native` for icons.
+- Use `expo-router` for navigation (file-based routing).
+
+Tech Stack:
+- Frontend: React Native, Expo, NativeWind v4.
+- Backend: Supabase (PostgreSQL).
+- State: Zustand.
+
+Rules:
+1. Always assume Mobile-First design.
+2. In 'Body Module', ensure hydration logic syncs with Supabase.
+3. In 'School Wars', handle logic for university ranking points carefully.
+4. Keep components small and reusable in `components/`.
+5. Never use HTML tags (div, span, h1). Always use React Native components (View, Text, TouchableOpacity).
